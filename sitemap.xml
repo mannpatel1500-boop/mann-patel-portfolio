@@ -1,6 +1,16 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url>
-    <loc>https://mannpatel.tech/</loc>
-  </url>
+<url><loc>https://mannpatel.tech/</loc></url>
+<url><loc>https://mannpatel.tech/automation.html</loc></url>
+<url><loc>https://mannpatel.tech/skills.html</loc></url>
+<url><loc>https://mannpatel.tech/physics.html</loc></url>
+<url><loc>https://mannpatel.tech/agents.html</loc></url>
+<url><loc>https://mannpatel.tech/journey.html</loc></url>
+<url><loc>https://mannpatel.tech/work.html</loc></url>
+<url><loc>https://mannpatel.tech/websites.html</loc></url>
+<url><loc>https://mannpatel.tech/leads.html</loc></url>
+<url><loc>https://mannpatel.tech/contact.html</loc></url>
+<url><loc>https://mannpatel.tech/marketing.html</loc></url>
+<url><loc>https://mannpatel.tech/about.html</loc></url>
+<url><loc>https://mannpatel.tech/cricket.html</loc></url>
 </urlset>
