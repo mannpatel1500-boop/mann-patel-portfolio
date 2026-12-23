@@ -191,3 +191,11 @@ body:has(.craft) header:not([data-open]) nav a:after,body:has(.craft) .mark b{ba
 .footline .ownership{font-size:.83rem;line-height:1.55;letter-spacing:-.018em}
 .ownership a{margin-left:.5em;text-decoration:underline;text-underline-offset:.21em}
 @media(max-width:530px){.footline .ownership{width:100%;order:4}.ownership a{display:inline-block}}
+
+@media (pointer:coarse),(max-width:760px){
+ .journeyFilm:not(.stills){--unit:88svh;overflow-anchor:none}
+ .journeyFilm:not(.stills) .stage{contain:layout paint;touch-action:pan-y pinch-zoom}
+ .take:not([hidden]) .proxy,.take:not([hidden]) .caption{will-change:transform,opacity}
+ .portrait canvas,.stage3d[data-renderer=worker]{filter:none}
+ .interact span{backdrop-filter:none}
+}
